@@ -4,6 +4,7 @@ SPDX-License-Identifier: Apache-2.0
 */
 import { CdklabsConstructLibrary } from "cdklabs-projen-project-types";
 import { Stability } from "projen/lib/cdk";
+import { NodePackageManager } from "projen/lib/javascript";
 
 const cdkVersion = "2.279.0";
 
@@ -36,6 +37,8 @@ const project = new CdklabsConstructLibrary({
   keywords: ["aws", "Amazon MQ", "ActiveMQ", "RabbitMQ", "AWS CDK"],
   gitignore: [".vscode", "**/.DS_Store"],
   jsiiVersion: "~5.9",
+  minNodeVersion: "22.0.0",
+  packageManager: NodePackageManager.YARN_CLASSIC,
 });
 
 project.bundler.addBundle("src/rabbitmq/custom-resource/handler/index.ts", {

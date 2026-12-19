@@ -96,7 +96,7 @@
     "@aws-sdk/util-arn-parser": "^3.972.60",
     "@types/aws-lambda": "^8.10.165",
     "@types/jest": "^29.5.14",
-    "@types/node": "^18",
+    "@types/node": "^22",
     "@typescript-eslint/eslint-plugin": "^8",
     "@typescript-eslint/parser": "^8",
     "aws-cdk": "^2",
@@ -140,7 +140,14 @@
     "cdk"
   ],
   "engines": {
-    "node": ">= 18.12.0"
+    "node": ">= 22.0.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "yarn",
+      "version": "1.22.22",
+      "onFail": "ignore"
+    }
   },
   "main": "lib/index.js",
   "license": "Apache-2.0",
