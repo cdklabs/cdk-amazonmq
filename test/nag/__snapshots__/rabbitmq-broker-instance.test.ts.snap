@@ -163,7 +163,7 @@ exports[`RabbitMqBrokerInstance Best Practices RabbitMQ Private Single Instance 
           "S3Bucket": {
             "Fn::Sub": "cdk-hnb659fds-assets-\${AWS::AccountId}-\${AWS::Region}",
           },
-          "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip",
+          "S3Key": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip",
         },
         "Description": "AWS CDK resource provider framework - isComplete (Default/fn/MqEventSource:TestBrokermyQueue/MqEsmDeleter:fnMqEventSourceTestBrokermyQueue9CD0AC00)",
         "Environment": {
@@ -193,7 +193,7 @@ exports[`RabbitMqBrokerInstance Best Practices RabbitMQ Private Single Instance 
             "Arn",
           ],
         },
-        "Runtime": "nodejs22.x",
+        "Runtime": "nodejs24.x",
         "Timeout": 900,
       },
       "Type": "AWS::Lambda::Function",
@@ -337,7 +337,7 @@ exports[`RabbitMqBrokerInstance Best Practices RabbitMQ Private Single Instance 
           "S3Bucket": {
             "Fn::Sub": "cdk-hnb659fds-assets-\${AWS::AccountId}-\${AWS::Region}",
           },
-          "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip",
+          "S3Key": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip",
         },
         "Description": "AWS CDK resource provider framework - onEvent (Default/fn/MqEventSource:TestBrokermyQueue/MqEsmDeleter:fnMqEventSourceTestBrokermyQueue9CD0AC00)",
         "Environment": {
@@ -370,7 +370,7 @@ exports[`RabbitMqBrokerInstance Best Practices RabbitMQ Private Single Instance 
             "Arn",
           ],
         },
-        "Runtime": "nodejs22.x",
+        "Runtime": "nodejs24.x",
         "Timeout": 900,
       },
       "Type": "AWS::Lambda::Function",
@@ -521,7 +521,7 @@ exports[`RabbitMqBrokerInstance Best Practices RabbitMQ Private Single Instance 
           "S3Bucket": {
             "Fn::Sub": "cdk-hnb659fds-assets-\${AWS::AccountId}-\${AWS::Region}",
           },
-          "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip",
+          "S3Key": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip",
         },
         "Description": "AWS CDK resource provider framework - onTimeout (Default/fn/MqEventSource:TestBrokermyQueue/MqEsmDeleter:fnMqEventSourceTestBrokermyQueue9CD0AC00)",
         "Environment": {
@@ -551,7 +551,7 @@ exports[`RabbitMqBrokerInstance Best Practices RabbitMQ Private Single Instance 
             "Arn",
           ],
         },
-        "Runtime": "nodejs22.x",
+        "Runtime": "nodejs24.x",
         "Timeout": 900,
       },
       "Type": "AWS::Lambda::Function",
@@ -822,7 +822,7 @@ exports[`RabbitMqBrokerInstance Best Practices RabbitMQ Private Single Instance 
             "Arn",
           ],
         },
-        "Runtime": "nodejs22.x",
+        "Runtime": "nodejs24.x",
       },
       "Type": "AWS::Lambda::Function",
     },
@@ -903,7 +903,7 @@ exports[`RabbitMqBrokerInstance Best Practices RabbitMQ Private Single Instance 
             "Arn",
           ],
         },
-        "Runtime": "nodejs22.x",
+        "Runtime": "nodejs24.x",
       },
       "Type": "AWS::Lambda::Function",
     },
