@@ -174,7 +174,7 @@
             "--platform=node",
             "--outfile=assets/rabbitmq/custom-resource/handler/index/index.js",
             "--packages=bundle",
-            "--tsconfig=tsconfig.dev.json",
+            "--tsconfig=test/tsconfig.json",
             "--external:@aws-sdk/*"
           ]
         }
@@ -193,7 +193,7 @@
             "--platform=node",
             "--outfile=assets/rabbitmq/custom-resource/handler/index/index.js",
             "--packages=bundle",
-            "--tsconfig=tsconfig.dev.json",
+            "--tsconfig=test/tsconfig.json",
             "--external:@aws-sdk/*",
             "--watch"
           ]

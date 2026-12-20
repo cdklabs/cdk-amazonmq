@@ -45,7 +45,7 @@ project.bundler.addBundle("src/rabbitmq/custom-resource/handler/index.ts", {
   target: "node22",
   platform: "node",
   externals: ["@aws-sdk/*"],
-  tsconfigPath: "tsconfig.dev.json",
+  tsconfigPath: "test/tsconfig.json",
 });
 
 project.eslint?.allowDevDeps(
