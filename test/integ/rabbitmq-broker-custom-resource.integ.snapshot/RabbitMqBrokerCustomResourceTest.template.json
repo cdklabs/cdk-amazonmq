@@ -24,7 +24,7 @@
     },
     "EngineType": "RABBITMQ",
     "EngineVersion": "3.13",
-    "HostInstanceType": "mq.t3.micro",
+    "HostInstanceType": "mq.m7g.medium",
     "PubliclyAccessible": true,
     "Users": [
      {
@@ -252,7 +252,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs18.x",
+    "Runtime": "nodejs22.x",
     "Timeout": 60
    },
    "DependsOn": [

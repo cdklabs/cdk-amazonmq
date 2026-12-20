@@ -1,0 +1,74 @@
+{
+  "/RabbitMqBrokerCustomResourceTest": [
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "RabbitMqBrokerCustomResourceTest.template.json"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/BrokerCreds/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerCreds13028F98"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/Broker/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerE1355FD6"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/App1Creds/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "App1Creds068A904D"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/RmqCustomResourceLogGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RmqCustomResourceLogGroupDFBFB414"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/RMQ99AE7FDC72BE1F76/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RMQ99AE7FDC72BE1F76D453C6BB"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/CreateApp1User/Resource99AE7FDC72BE1F76/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CreateApp1UserResource99AE7FDC72BE1F763E314621"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/RMQ99AE7FDC72BE1F76/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RMQ99AE7FDC72BE1F76ServiceRoleE298F77A"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/GrantApp1UserPermissions/Resource99AE7FDC72BE1F76/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "GrantApp1UserPermissionsResource99AE7FDC72BE1F767EE04728"
+    }
+  ],
+  "/RabbitMqBrokerCustomResourceTest/RMQ99AE7FDC72BE1F76/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RMQ99AE7FDC72BE1F76ServiceRoleDefaultPolicyFE8AB364"
+    }
+  ]
+}

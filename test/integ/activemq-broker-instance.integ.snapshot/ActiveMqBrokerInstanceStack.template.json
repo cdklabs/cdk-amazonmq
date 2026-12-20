@@ -884,7 +884,7 @@
    "Type": "AWS::Lambda::Function",
    "Properties": {
     "Handler": "index.handler",
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Timeout": 900,
     "Code": {
      "S3Bucket": {
@@ -1079,7 +1079,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "ef21cb384d41ed20205a0339e36b24f9e2afcd037de0906c5cab26663e9b7333.zip"
+     "S3Key": "c9d1d07923d0f8ab6af3acda6258682dda29d21143744e6d1e33ad4253cd1715.zip"
     },
     "Environment": {
      "Variables": {
@@ -1107,7 +1107,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Timeout": 30,
     "VpcConfig": {
      "SecurityGroupIds": [
@@ -1263,7 +1263,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "ActiveMqListenerServiceRoleDefaultPolicy44809135",
@@ -1414,7 +1414,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "ActiveMqListenerMqEventSourceActiveMqBrokerInstanceStackBroker94B6AF23myQueueoneventServiceRoleDefaultPolicy1289D624",
@@ -1495,7 +1495,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x"
+    "Runtime": "nodejs24.x"
    },
    "DependsOn": [
     "ActiveMqListenerMqEventSourceActiveMqBrokerInstanceStackBroker94B6AF23myQueueiscompleteServiceRoleDefaultPolicy94B8B18B",
@@ -1635,7 +1635,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip"
+     "S3Key": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip"
     },
     "Description": "AWS CDK resource provider framework - onEvent (ActiveMqBrokerInstanceStack/ActiveMqListener/MqEventSource:ActiveMqBrokerInstanceStackBroker94B6AF23myQueue/MqEsmDeleter:ActiveMqBrokerInstanceStackActiveMqListenerMqEventSourceActiveMqBrokerInstanceStackBroke",
     "Environment": {
@@ -1668,7 +1668,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Timeout": 900
    },
    "DependsOn": [
@@ -1802,7 +1802,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip"
+     "S3Key": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip"
     },
     "Description": "AWS CDK resource provider framework - isComplete (ActiveMqBrokerInstanceStack/ActiveMqListener/MqEventSource:ActiveMqBrokerInstanceStackBroker94B6AF23myQueue/MqEsmDeleter:ActiveMqBrokerInstanceStackActiveMqListenerMqEventSourceActiveMqBrokerInstanceStackBr",
     "Environment": {
@@ -1832,7 +1832,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Timeout": 900
    },
    "DependsOn": [
@@ -1966,7 +1966,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip"
+     "S3Key": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip"
     },
     "Description": "AWS CDK resource provider framework - onTimeout (ActiveMqBrokerInstanceStack/ActiveMqListener/MqEventSource:ActiveMqBrokerInstanceStackBroker94B6AF23myQueue/MqEsmDeleter:ActiveMqBrokerInstanceStackActiveMqListenerMqEventSourceActiveMqBrokerInstanceStackBro",
     "Environment": {
@@ -1996,7 +1996,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Timeout": 900
    },
    "DependsOn": [

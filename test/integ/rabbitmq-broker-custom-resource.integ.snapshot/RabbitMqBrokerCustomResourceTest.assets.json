@@ -1,5 +1,5 @@
 {
-  "version": "50.0.0",
+  "version": "55.0.0",
   "files": {
     "e886b66c66b381df0e7244313604bf6ce94dd9235e8bedf27cd52f99c0830b41": {
       "displayName": "RMQ99AE7FDC72BE1F76/Code",
@@ -15,16 +15,16 @@
         }
       }
     },
-    "c5329ca63171a4b439221769cbf3dd53270dd12e57353b21d5993667da1f66db": {
+    "47532837fba656aa30597a32fb4ba48b5fe2f5e21cf504a460367702165963c6": {
       "displayName": "RabbitMqBrokerCustomResourceTest Template",
       "source": {
         "path": "RabbitMqBrokerCustomResourceTest.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-0216423a": {
+        "current_account-current_region-ebec3880": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "c5329ca63171a4b439221769cbf3dd53270dd12e57353b21d5993667da1f66db.json",
+          "objectKey": "47532837fba656aa30597a32fb4ba48b5fe2f5e21cf504a460367702165963c6.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

@@ -1,0 +1,272 @@
+{
+  "/RabbitMqBrokerInstanceTest": [
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "RabbitMqBrokerInstanceTest.template.json"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener": [
+    {
+      "type": "function-mq-permissions",
+      "data": "Additional permissions following https://docs.aws.amazon.com/lambda/latest/dg/with-mq.html#events-mq-permissions"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/BrokerCreds/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerCreds13028F98"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/Broker/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerE1355FD6"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aFD4BFC8A"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/ExchangeCountAlarm/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ExchangeCountAlarm66F8A29F"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListener30550EFB"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitPublisher/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitPublisherE6CB8FBF"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitMqSubscriber/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitMqSubscriber360F32E4"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/Broker/LogRetentiongeneral/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerLogRetentiongeneralFCA2F3E7"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/Broker/LogRetentionchannel/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerLogRetentionchannel6575374E"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/Broker/LogRetentionconnection/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerLogRetentionconnection11B1D401"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRole9741ECFB"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerServiceRoleC22D122D"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/LogRetention/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerLogRetentionB22A5CDD"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsFF0283A8"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitPublisher/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitPublisherServiceRole5A2FBEB6"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitPublisher/LogRetention/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitPublisherLogRetention3E18A75E"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitMqSubscriber/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitMqSubscriberServiceRoleC3492ABA"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitMqSubscriber/LogRetention/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitMqSubscriberLogRetention86571C24"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRoleDefaultPolicyADDA7DEB"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerServiceRoleDefaultPolicy64BEE7A0"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/onevent/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsoneventFCF503DB"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/iscomplete/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsiscompleteF72AA9DE"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleterCR:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterCRRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC169BA96F"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitPublisher/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitPublisherServiceRoleDefaultPolicyBD37AE24"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitMqSubscriber/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitMqSubscriberServiceRoleDefaultPolicyD65FE432"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/onevent/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsoneventServiceRoleA34FC094"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/iscomplete/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsiscompleteServiceRoleA38A7B88"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-onEvent/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACframeworkonEvent9BDB734C"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-isComplete/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACframeworkisCompleteA7512DBD"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-onTimeout/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACframeworkonTimeoutD273E976"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/waiter-state-machine/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACwaiterstatemachineF5070887"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/onevent/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsoneventServiceRoleDefaultPolicyBFF18434"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/iscomplete/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsiscompleteServiceRoleDefaultPolicyFDF30055"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-onEvent/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACframeworkonEventServiceRole7C0E0800"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-isComplete/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACframeworkisCompleteServiceRoleA83D3BE7"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-onTimeout/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACframeworkonTimeoutServiceRole8C40EB85"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/waiter-state-machine/Role/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACwaiterstatemachineRole15C4A85F"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-onEvent/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACframeworkonEventServiceRoleDefaultPolicy30459047"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-isComplete/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACframeworkisCompleteServiceRoleDefaultPol3C146C7B"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-onTimeout/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACframeworkonTimeoutServiceRoleDefaultPoli06509D3E"
+    }
+  ],
+  "/RabbitMqBrokerInstanceTest/RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/waiter-state-machine/Role/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "RabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsMqEsmDeleterRabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24ACwaiterstatemachineRoleDefaultPolicy3B49E188"
+    }
+  ]
+}

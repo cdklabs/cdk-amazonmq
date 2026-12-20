@@ -19,6 +19,8 @@ import {
 
 const app = new App({
   treeMetadata: false,
+  stackTraces: false,
+  context: { "aws:cdk:disable-creation-stack-traces": true },
 });
 
 const stack = new Stack(app, "RabbitMqBrokerInstanceTest");
@@ -35,7 +37,7 @@ const brokerAdminCreds = new Secret(stack, "BrokerCreds", {
 const broker = new RabbitMqBrokerInstance(stack, "Broker", {
   publiclyAccessible: true,
   version: RabbitMqBrokerEngineVersion.V3_13,
-  instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
+  instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {
       username: brokerAdminCreds.secretValueFromJson("username").unsafeUnwrap(),

@@ -1,0 +1,26 @@
+{
+  "/RabbitMqBrokerInstanceConfigManagedTest": [
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "RabbitMqBrokerInstanceConfigManagedTest.template.json"
+    }
+  ],
+  "/RabbitMqBrokerInstanceConfigManagedTest/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    }
+  ],
+  "/RabbitMqBrokerInstanceConfigManagedTest/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    }
+  ],
+  "/RabbitMqBrokerInstanceConfigManagedTest/Broker/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerE1355FD6"
+    }
+  ]
+}

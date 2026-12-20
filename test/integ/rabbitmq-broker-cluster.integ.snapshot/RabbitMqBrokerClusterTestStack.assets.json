@@ -1,5 +1,5 @@
 {
-  "version": "50.0.0",
+  "version": "55.0.0",
   "files": {
     "2819175352ad1ce0dae768e83fc328fb70fb5f10b4a8ff0ccbcb791f02b0716d": {
       "displayName": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/Code",
@@ -15,16 +15,16 @@
         }
       }
     },
-    "c7e8b88a7f4dd8c92b8e995b49c305b757fec23bbc2a819b5335d4f89ae85706": {
+    "8ed2c19a6ca33455a919e1fde873cd4f8ff302636dc789eca3d2b4f213d75342": {
       "displayName": "RabbitMqPublisher/Code",
       "source": {
-        "path": "asset.c7e8b88a7f4dd8c92b8e995b49c305b757fec23bbc2a819b5335d4f89ae85706",
+        "path": "asset.8ed2c19a6ca33455a919e1fde873cd4f8ff302636dc789eca3d2b4f213d75342",
         "packaging": "zip"
       },
       "destinations": {
-        "current_account-current_region-1602f0b5": {
+        "current_account-current_region-af41a416": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "c7e8b88a7f4dd8c92b8e995b49c305b757fec23bbc2a819b5335d4f89ae85706.zip",
+          "objectKey": "8ed2c19a6ca33455a919e1fde873cd4f8ff302636dc789eca3d2b4f213d75342.zip",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
@@ -71,30 +71,30 @@
         }
       }
     },
-    "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57": {
+    "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8": {
       "displayName": "RabbitMqListener/MqEventSource:RabbitMqBrokerClusterTestStackBroker96B84F1Buser-events/MqEsmDeleter:RabbitMqBrokerClusterTestStackRabbitMqListenerMqEventSourceRabbitMqBrokerClusterTestStackBroker96B84F1BusereventsE2A0FBE2/framework-onEvent/Code",
       "source": {
-        "path": "asset.07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57",
+        "path": "asset.5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8",
         "packaging": "zip"
       },
       "destinations": {
-        "current_account-current_region-3e934f01": {
+        "current_account-current_region-e48667fd": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip",
+          "objectKey": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
     },
-    "40425a83a9b1dd03ed8539551893854347105c6d7ccfedea42d6b15ce06e5080": {
+    "485391f8a31ac9d208daf6cdf44eedbc8b16de4da59cd1df82cf12addf53c241": {
       "displayName": "RabbitMqBrokerClusterTestStack Template",
       "source": {
         "path": "RabbitMqBrokerClusterTestStack.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-fbf9f5a6": {
+        "current_account-current_region-eaf8a00d": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "40425a83a9b1dd03ed8539551893854347105c6d7ccfedea42d6b15ce06e5080.json",
+          "objectKey": "485391f8a31ac9d208daf6cdf44eedbc8b16de4da59cd1df82cf12addf53c241.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

@@ -52,6 +52,8 @@ import {
 
 const app = new App({
   treeMetadata: false,
+  stackTraces: false,
+  context: { "aws:cdk:disable-creation-stack-traces": true },
 });
 
 const stack = new Stack(app, "ActiveMqBrokerRedundantPairStack");

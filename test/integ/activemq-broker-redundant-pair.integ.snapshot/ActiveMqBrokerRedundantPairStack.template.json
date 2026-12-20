@@ -647,7 +647,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "00e5d9d2ea20821745c35f55cd8429ccdec4b1b2d6b6385c90b84e52feb323ba.zip"
+     "S3Key": "1b1fd165262176b95ff54f84806fa3d8cf7c1f429f81d6aac8d7e611d08e7c8f.zip"
     },
     "Environment": {
      "Variables": {
@@ -694,7 +694,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Timeout": 30,
     "VpcConfig": {
      "SecurityGroupIds": [
@@ -808,7 +808,7 @@
    "Type": "AWS::Lambda::Function",
    "Properties": {
     "Handler": "index.handler",
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Timeout": 900,
     "Code": {
      "S3Bucket": {
@@ -1003,7 +1003,7 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "975ad002eebb61c36610182bfde049ada893679a198958bd265d10450872ddf5.zip"
+     "S3Key": "6147d88a669e30cfd9aa096f3f8dfc9795f42126db9a65075222dc48a912724e.zip"
     },
     "Environment": {
      "Variables": {
@@ -1050,7 +1050,7 @@
       "Arn"
      ]
     },
-    "Runtime": "nodejs22.x",
+    "Runtime": "nodejs24.x",
     "Timeout": 30,
     "VpcConfig": {
      "SecurityGroupIds": [
