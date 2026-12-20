@@ -120,8 +120,7 @@ export interface BrokerDeploymentBaseProps extends BrokerDeploymentProps {
   readonly cloudwatchLogsExports?: BrokerCloudwatchLogsExports;
   readonly users: CfnBroker.UserProperty[];
   readonly ldapServerMetadata?:
-    | IResolvable
-    | CfnBroker.LdapServerMetadataProperty;
+    IResolvable | CfnBroker.LdapServerMetadataProperty;
 }
 
 export abstract class BrokerDeploymentBase
@@ -148,8 +147,7 @@ export abstract class BrokerDeploymentBase
 
   /** @internal */
   protected _configurationIdProperty:
-    | CfnBroker.ConfigurationIdProperty
-    | undefined;
+    CfnBroker.ConfigurationIdProperty | undefined;
 
   /** @internal */
   protected _configuration: IBrokerConfiguration | undefined;
