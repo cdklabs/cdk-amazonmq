@@ -1,16 +1,16 @@
 {
-  "version": "50.0.0",
+  "version": "55.0.0",
   "files": {
-    "00e5d9d2ea20821745c35f55cd8429ccdec4b1b2d6b6385c90b84e52feb323ba": {
+    "1b1fd165262176b95ff54f84806fa3d8cf7c1f429f81d6aac8d7e611d08e7c8f": {
       "displayName": "MqttPublisher/Code",
       "source": {
-        "path": "asset.00e5d9d2ea20821745c35f55cd8429ccdec4b1b2d6b6385c90b84e52feb323ba",
+        "path": "asset.1b1fd165262176b95ff54f84806fa3d8cf7c1f429f81d6aac8d7e611d08e7c8f",
         "packaging": "zip"
       },
       "destinations": {
-        "current_account-current_region-71d9d4b7": {
+        "current_account-current_region-ef9c23af": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "00e5d9d2ea20821745c35f55cd8429ccdec4b1b2d6b6385c90b84e52feb323ba.zip",
+          "objectKey": "1b1fd165262176b95ff54f84806fa3d8cf7c1f429f81d6aac8d7e611d08e7c8f.zip",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
@@ -29,30 +29,30 @@
         }
       }
     },
-    "975ad002eebb61c36610182bfde049ada893679a198958bd265d10450872ddf5": {
+    "6147d88a669e30cfd9aa096f3f8dfc9795f42126db9a65075222dc48a912724e": {
       "displayName": "MqttSubscriber/Code",
       "source": {
-        "path": "asset.975ad002eebb61c36610182bfde049ada893679a198958bd265d10450872ddf5",
+        "path": "asset.6147d88a669e30cfd9aa096f3f8dfc9795f42126db9a65075222dc48a912724e",
         "packaging": "zip"
       },
       "destinations": {
-        "current_account-current_region-14b69f4f": {
+        "current_account-current_region-fd8ac0a0": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "975ad002eebb61c36610182bfde049ada893679a198958bd265d10450872ddf5.zip",
+          "objectKey": "6147d88a669e30cfd9aa096f3f8dfc9795f42126db9a65075222dc48a912724e.zip",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
     },
-    "ef5a8b1b38a02b70df94525a89c2eec62a3fb4a3abb218526076f934d7a02f9d": {
+    "658cfa1e23736dbafdbffe36a11a3e217e31d17781bef43bbc527636f4e1f78c": {
       "displayName": "ActiveMqBrokerRedundantPairStack Template",
       "source": {
         "path": "ActiveMqBrokerRedundantPairStack.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-27a1b167": {
+        "current_account-current_region-9eb4c18a": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "ef5a8b1b38a02b70df94525a89c2eec62a3fb4a3abb218526076f934d7a02f9d.json",
+          "objectKey": "658cfa1e23736dbafdbffe36a11a3e217e31d17781bef43bbc527636f4e1f78c.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

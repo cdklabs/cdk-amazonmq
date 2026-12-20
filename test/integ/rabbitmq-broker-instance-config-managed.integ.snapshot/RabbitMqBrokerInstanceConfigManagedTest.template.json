@@ -11,7 +11,7 @@
     },
     "EngineType": "RABBITMQ",
     "EngineVersion": "3.13",
-    "HostInstanceType": "mq.t3.micro",
+    "HostInstanceType": "mq.m7g.medium",
     "PubliclyAccessible": false,
     "Users": []
    }

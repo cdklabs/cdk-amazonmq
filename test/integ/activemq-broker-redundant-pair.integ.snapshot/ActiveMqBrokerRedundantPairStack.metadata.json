@@ -1,0 +1,272 @@
+{
+  "/ActiveMqBrokerRedundantPairStack": [
+    {
+      "type": "aws:cdk:acknowledged-rules",
+      "data": {
+        "CloudFormation-Validate::W3010": "Literal AZs in template are the result of accessing stack.availabilityZones, this is expected and safe"
+      }
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "ActiveMqBrokerRedundantPairStack.template.json"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/ActiveConsole": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ActiveConsole"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/ActiveStompUrl": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ActiveStompUrl"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/ActiveStompPort": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ActiveStompPort"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/ActiveIpAddress": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "ActiveIpAddress"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/StandbyConsole": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StandbyConsole"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/StandbyStompUrl": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StandbyStompUrl"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/StandbyStompPort": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StandbyStompPort"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/StandbyIpAddress": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "StandbyIpAddress"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BrokerVpc/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerVpc3A93CA16"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/SecretsManagerVPCeSG/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SecretsManagerVPCeSGA686095E"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/SecretsManagerVPCeSG/from ActiveMqBrokerRedundantPairStackMqttPublisherSG9C988098:443": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SecretsManagerVPCeSGfromActiveMqBrokerRedundantPairStackMqttPublisherSG9C9880984435D7CBF2E"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/SecretsManagerVPCeSG/from ActiveMqBrokerRedundantPairStackMqttSubscriberSGDDD61D4B:443": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "SecretsManagerVPCeSGfromActiveMqBrokerRedundantPairStackMqttSubscriberSGDDD61D4B4430566D1B7"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BrokerUser/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerUserC8D843BF"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/Broker/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerE1355FD6"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttPublisherSG/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttPublisherSGFC0FDEC8"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttPublisherSG/to ActiveMqBrokerRedundantPairStackBrokerAMQSG37B71013:{IndirectPort}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttPublisherSGtoActiveMqBrokerRedundantPairStackBrokerAMQSG37B71013IndirectPortED4D6BBA"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttPublisherSG/to ActiveMqBrokerRedundantPairStackSecretsManagerVPCeSG632236C0:443": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttPublisherSGtoActiveMqBrokerRedundantPairStackSecretsManagerVPCeSG632236C0443A0BB7E24"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttPublisher/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttPublisher6F739522"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aFD4BFC8A"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttSubscriberSG/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttSubscriberSGF523C88E"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttSubscriberSG/to ActiveMqBrokerRedundantPairStackBrokerAMQSG37B71013:{IndirectPort}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttSubscriberSGtoActiveMqBrokerRedundantPairStackBrokerAMQSG37B71013IndirectPort59FB445A"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttSubscriberSG/to ActiveMqBrokerRedundantPairStackSecretsManagerVPCeSG632236C0:443": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttSubscriberSGtoActiveMqBrokerRedundantPairStackSecretsManagerVPCeSG632236C0443623AABF4"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttSubscriber/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttSubscriber470C4F97"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BrokerVpc/PrivateSubnet1/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerVpcPrivateSubnet1SubnetA5340936"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BrokerVpc/PrivateSubnet1/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerVpcPrivateSubnet1RouteTable6A753C97"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BrokerVpc/PrivateSubnet1/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerVpcPrivateSubnet1RouteTableAssociationE30FB4E6"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BrokerVpc/PrivateSubnet2/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerVpcPrivateSubnet2Subnet6E2FB068"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BrokerVpc/PrivateSubnet2/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerVpcPrivateSubnet2RouteTable242AB0A2"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BrokerVpc/PrivateSubnet2/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerVpcPrivateSubnet2RouteTableAssociationD4B0A522"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/BrokerVpc/SecretsManagerEndpoint/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerVpcSecretsManagerEndpointFFEDBDF2"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/Broker/AMQ_SG/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerAMQSG2734DF6F"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/Broker/AMQ_SG/from ActiveMqBrokerRedundantPairStackMqttPublisherSG9C988098:{IndirectPort}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerAMQSGfromActiveMqBrokerRedundantPairStackMqttPublisherSG9C988098IndirectPortBFB7F68D"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/Broker/AMQ_SG/from ActiveMqBrokerRedundantPairStackMqttSubscriberSGDDD61D4B:{IndirectPort}": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BrokerAMQSGfromActiveMqBrokerRedundantPairStackMqttSubscriberSGDDD61D4BIndirectPort309C4E24"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttPublisher/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttPublisherServiceRole77A3C72E"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttPublisher/LogRetention/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttPublisherLogRetention71725F0C"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRole9741ECFB"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttSubscriber/ServiceRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttSubscriberServiceRole7426B0E6"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttSubscriber/LogRetention/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttSubscriberLogRetentionD8B0FF2B"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttPublisher/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttPublisherServiceRoleDefaultPolicy1350B7F8"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRoleDefaultPolicyADDA7DEB"
+    }
+  ],
+  "/ActiveMqBrokerRedundantPairStack/MqttSubscriber/ServiceRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "MqttSubscriberServiceRoleDefaultPolicy2DDB5E23"
+    }
+  ]
+}

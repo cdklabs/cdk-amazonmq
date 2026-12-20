@@ -1,5 +1,5 @@
 {
-  "version": "50.0.0",
+  "version": "55.0.0",
   "files": {
     "2819175352ad1ce0dae768e83fc328fb70fb5f10b4a8ff0ccbcb791f02b0716d": {
       "displayName": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/Code",
@@ -57,58 +57,58 @@
         }
       }
     },
-    "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57": {
+    "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8": {
       "displayName": "RabbitListener/MqEventSource:RabbitMqBrokerInstanceTestBroker1C6CA076user-events/MqEsmDeleter:RabbitMqBrokerInstanceTestRabbitListenerMqEventSourceRabbitMqBrokerInstanceTestBroker1C6CA076usereventsAA0E24AC/framework-onEvent/Code",
       "source": {
-        "path": "asset.07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57",
+        "path": "asset.5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8",
         "packaging": "zip"
       },
       "destinations": {
-        "current_account-current_region-3e934f01": {
+        "current_account-current_region-e48667fd": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip",
+          "objectKey": "5c9fd00ba20b9f0f8161f2bd2ccae0f9c29df2b76d34155b8bf281abc354adc8.zip",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
     },
-    "c7e8b88a7f4dd8c92b8e995b49c305b757fec23bbc2a819b5335d4f89ae85706": {
+    "8ed2c19a6ca33455a919e1fde873cd4f8ff302636dc789eca3d2b4f213d75342": {
       "displayName": "RabbitPublisher/Code",
       "source": {
-        "path": "asset.c7e8b88a7f4dd8c92b8e995b49c305b757fec23bbc2a819b5335d4f89ae85706",
+        "path": "asset.8ed2c19a6ca33455a919e1fde873cd4f8ff302636dc789eca3d2b4f213d75342",
         "packaging": "zip"
       },
       "destinations": {
-        "current_account-current_region-1602f0b5": {
+        "current_account-current_region-af41a416": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "c7e8b88a7f4dd8c92b8e995b49c305b757fec23bbc2a819b5335d4f89ae85706.zip",
+          "objectKey": "8ed2c19a6ca33455a919e1fde873cd4f8ff302636dc789eca3d2b4f213d75342.zip",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
     },
-    "37a296c5023f81f3523071b714e30c2fcfa4e1b357082c82f172e5f606eeff81": {
+    "11008d8e8f001691fd2c61cdf87db14856710914073c2a9e3aaa8d1e1fea1503": {
       "displayName": "RabbitMqSubscriber/Code",
       "source": {
-        "path": "asset.37a296c5023f81f3523071b714e30c2fcfa4e1b357082c82f172e5f606eeff81",
+        "path": "asset.11008d8e8f001691fd2c61cdf87db14856710914073c2a9e3aaa8d1e1fea1503",
         "packaging": "zip"
       },
       "destinations": {
-        "current_account-current_region-95c8faa1": {
+        "current_account-current_region-8db01881": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "37a296c5023f81f3523071b714e30c2fcfa4e1b357082c82f172e5f606eeff81.zip",
+          "objectKey": "11008d8e8f001691fd2c61cdf87db14856710914073c2a9e3aaa8d1e1fea1503.zip",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
     },
-    "a862d871d46c2d9eda8898d3d374c77b7770af33f65d61cde783e4adf02de450": {
+    "3f109249366a5456bddfd1fe6bc29b94f90f367b29ac8c5bcae765664ffb4b95": {
       "displayName": "RabbitMqBrokerInstanceTest Template",
       "source": {
         "path": "RabbitMqBrokerInstanceTest.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-2cbc718c": {
+        "current_account-current_region-fa18c6a2": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "a862d871d46c2d9eda8898d3d374c77b7770af33f65d61cde783e4adf02de450.json",
+          "objectKey": "3f109249366a5456bddfd1fe6bc29b94f90f367b29ac8c5bcae765664ffb4b95.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

@@ -30,7 +30,7 @@
     },
     {
       "name": "@types/node",
-      "version": "^18",
+      "version": "^22",
       "type": "build"
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "name": "commit-and-tag-version",
-      "version": "^12",
+      "version": "^13",
       "type": "build"
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "name": "jest-junit",
-      "version": "^16",
+      "version": "^17",
       "type": "build"
     },
     {
@@ -161,7 +161,7 @@
     },
     {
       "name": "aws-cdk-lib",
-      "version": "^2.240.0",
+      "version": "^2.279.0",
       "type": "peer"
     },
     {

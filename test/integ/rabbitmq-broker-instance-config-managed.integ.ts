@@ -12,6 +12,8 @@ import {
 
 const app = new App({
   treeMetadata: false,
+  stackTraces: false,
+  context: { "aws:cdk:disable-creation-stack-traces": true },
 });
 
 const stack = new Stack(app, "RabbitMqBrokerInstanceConfigManagedTest");
@@ -19,7 +21,7 @@ const stack = new Stack(app, "RabbitMqBrokerInstanceConfigManagedTest");
 new RabbitMqBrokerInstance(stack, "Broker", {
   publiclyAccessible: false,
   version: RabbitMqBrokerEngineVersion.V3_13,
-  instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
+  instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.configManaged(),
 });
 

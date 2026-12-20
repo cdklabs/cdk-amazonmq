@@ -4,6 +4,8 @@
 
 ### ActiveMqBrokerConfiguration <a name="ActiveMqBrokerConfiguration" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerConfiguration">IBrokerConfiguration</a>
+
 #### Initializers <a name="Initializers" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration.Initializer"></a>
 
 ```typescript
@@ -44,6 +46,7 @@ new ActiveMqBrokerConfiguration(scope: Construct, id: string, props: ActiveMqBro
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration.associateWith">associateWith</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration.createRevision">createRevision</a></code> | *No description.* |
@@ -75,7 +78,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerConfiguration.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -316,7 +339,7 @@ public readonly revision: number;
 
 ### ActiveMqBrokerDeploymentBase <a name="ActiveMqBrokerDeploymentBase" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase"></a>
 
-- *Implements:* <a href="#@cdklabs/cdk-amazonmq.IActiveMqBrokerDeployment">IActiveMqBrokerDeployment</a>
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerDeployment">IBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IActiveMqBrokerDeployment">IActiveMqBrokerDeployment</a>
 
 #### Initializers <a name="Initializers" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase.Initializer"></a>
 
@@ -358,6 +381,7 @@ new ActiveMqBrokerDeploymentBase(scope: Construct, id: string, props: ActiveMqBr
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase.metric">metric</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase.metricAmqpMaximumConnections">metricAmqpMaximumConnections</a></code> | *No description.* |
@@ -427,7 +451,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerDeploymentBase.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -1127,7 +1171,7 @@ public readonly configuration: IActiveMqBrokerConfiguration;
 
 ### ActiveMqBrokerInstance <a name="ActiveMqBrokerInstance" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerInstance"></a>
 
-- *Implements:* <a href="#@cdklabs/cdk-amazonmq.IActiveMqBrokerInstance">IActiveMqBrokerInstance</a>
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerDeployment">IBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IActiveMqBrokerDeployment">IActiveMqBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IActiveMqBrokerInstance">IActiveMqBrokerInstance</a>, <a href="#@cdklabs/cdk-amazonmq.IActiveMqBroker">IActiveMqBroker</a>
 
 A representation of a single-instance broker comprised of one broker in one Availability Zone.
 
@@ -1177,6 +1221,7 @@ new ActiveMqBrokerInstance(scope: Construct, id: string, props: ActiveMqBrokerIn
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerInstance.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerInstance.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerInstance.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerInstance.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerInstance.metric">metric</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerInstance.metricAmqpMaximumConnections">metricAmqpMaximumConnections</a></code> | *No description.* |
@@ -1246,7 +1291,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerInstance.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerInstance.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -2060,7 +2125,7 @@ Gets the IP address of the ENI of the Amazon MQ for ActiveMQ broker.
 
 ### ActiveMqBrokerRedundantPair <a name="ActiveMqBrokerRedundantPair" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerRedundantPair"></a>
 
-- *Implements:* <a href="#@cdklabs/cdk-amazonmq.IActiveMqBrokerRedundantPair">IActiveMqBrokerRedundantPair</a>
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerDeployment">IBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IActiveMqBrokerDeployment">IActiveMqBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IActiveMqBrokerRedundantPair">IActiveMqBrokerRedundantPair</a>
 
 A representation of an active/standby broker that is comprised of two brokers in two different Availability Zones.
 
@@ -2110,6 +2175,7 @@ new ActiveMqBrokerRedundantPair(scope: Construct, id: string, props: ActiveMqBro
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerRedundantPair.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerRedundantPair.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerRedundantPair.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerRedundantPair.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerRedundantPair.metric">metric</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.ActiveMqBrokerRedundantPair.metricAmqpMaximumConnections">metricAmqpMaximumConnections</a></code> | *No description.* |
@@ -2179,7 +2245,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerRedundantPair.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerRedundantPair.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -2993,7 +3079,7 @@ The second broker of the redundant pair for the deployment.
 
 ### BrokerConfiguration <a name="BrokerConfiguration" id="@cdklabs/cdk-amazonmq.BrokerConfiguration"></a>
 
-- *Implements:* <a href="#@cdklabs/cdk-amazonmq.IBrokerConfiguration">IBrokerConfiguration</a>
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerConfiguration">IBrokerConfiguration</a>
 
 #### Initializers <a name="Initializers" id="@cdklabs/cdk-amazonmq.BrokerConfiguration.Initializer"></a>
 
@@ -3035,6 +3121,7 @@ new BrokerConfiguration(scope: Construct, id: string, props: ConfigurationProps)
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.BrokerConfiguration.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.BrokerConfiguration.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.BrokerConfiguration.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.BrokerConfiguration.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 
 ---
@@ -3064,7 +3151,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.BrokerConfiguration.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.BrokerConfiguration.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -3254,7 +3361,7 @@ public readonly revision: number;
 
 ### BrokerDeploymentBase <a name="BrokerDeploymentBase" id="@cdklabs/cdk-amazonmq.BrokerDeploymentBase"></a>
 
-- *Implements:* <a href="#@cdklabs/cdk-amazonmq.IBrokerDeployment">IBrokerDeployment</a>
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerDeployment">IBrokerDeployment</a>
 
 #### Initializers <a name="Initializers" id="@cdklabs/cdk-amazonmq.BrokerDeploymentBase.Initializer"></a>
 
@@ -3296,6 +3403,7 @@ new BrokerDeploymentBase(scope: Construct, id: string, props: BrokerDeploymentBa
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.BrokerDeploymentBase.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.BrokerDeploymentBase.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.BrokerDeploymentBase.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.BrokerDeploymentBase.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.BrokerDeploymentBase.metric">metric</a></code> | *No description.* |
 
@@ -3326,7 +3434,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.BrokerDeploymentBase.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.BrokerDeploymentBase.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -3547,6 +3675,8 @@ Manages connections for the cluster.
 
 ### ConfigurationAssociation <a name="ConfigurationAssociation" id="@cdklabs/cdk-amazonmq.ConfigurationAssociation"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware
+
 #### Initializers <a name="Initializers" id="@cdklabs/cdk-amazonmq.ConfigurationAssociation.Initializer"></a>
 
 ```typescript
@@ -3587,6 +3717,7 @@ new ConfigurationAssociation(scope: Construct, id: string, props: ConfigurationA
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.ConfigurationAssociation.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ConfigurationAssociation.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.ConfigurationAssociation.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.ConfigurationAssociation.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 
 ---
@@ -3616,7 +3747,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.ConfigurationAssociation.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.ConfigurationAssociation.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -3773,7 +3924,7 @@ The stack in which this resource is defined.
 
 ### RabbitMqBrokerCluster <a name="RabbitMqBrokerCluster" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerCluster"></a>
 
-- *Implements:* <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBrokerCluster">IRabbitMqBrokerCluster</a>
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerDeployment">IBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBrokerDeployment">IRabbitMqBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBroker">IRabbitMqBroker</a>, <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBrokerCluster">IRabbitMqBrokerCluster</a>
 
 A representation of a RabbitMQ cluster deployment is a logical grouping of three RabbitMQ broker nodes behind a Network Load Balancer, each sharing users, queues, and a distributed state across multiple Availability Zones (AZ).
 
@@ -3817,6 +3968,7 @@ new RabbitMqBrokerCluster(scope: Construct, id: string, props: RabbitMqBrokerClu
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerCluster.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerCluster.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerCluster.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerCluster.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerCluster.metric">metric</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerCluster.metricAckRate">metricAckRate</a></code> | *No description.* |
@@ -3866,7 +4018,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerCluster.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerCluster.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -4432,6 +4604,8 @@ public readonly endpoints: RabbitMqBrokerEndpoints;
 
 ### RabbitMqBrokerConfiguration <a name="RabbitMqBrokerConfiguration" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerConfiguration">IBrokerConfiguration</a>
+
 #### Initializers <a name="Initializers" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration.Initializer"></a>
 
 ```typescript
@@ -4472,6 +4646,7 @@ new RabbitMqBrokerConfiguration(scope: Construct, id: string, props: RabbitMqBro
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration.associateWith">associateWith</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration.createRevision">createRevision</a></code> | *No description.* |
@@ -4503,7 +4678,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerConfiguration.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -4744,7 +4939,7 @@ public readonly revision: number;
 
 ### RabbitMqBrokerDeploymentBase <a name="RabbitMqBrokerDeploymentBase" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase"></a>
 
-- *Implements:* <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBrokerDeployment">IRabbitMqBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBroker">IRabbitMqBroker</a>
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerDeployment">IBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBrokerDeployment">IRabbitMqBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBroker">IRabbitMqBroker</a>
 
 #### Initializers <a name="Initializers" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase.Initializer"></a>
 
@@ -4786,6 +4981,7 @@ new RabbitMqBrokerDeploymentBase(scope: Construct, id: string, props: RabbitMqBr
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase.metric">metric</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase.metricAckRate">metricAckRate</a></code> | *No description.* |
@@ -4835,7 +5031,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerDeploymentBase.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -5295,7 +5511,7 @@ public readonly endpoints: RabbitMqBrokerEndpoints;
 
 ### RabbitMqBrokerInstance <a name="RabbitMqBrokerInstance" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerInstance"></a>
 
-- *Implements:* <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBrokerInstance">IRabbitMqBrokerInstance</a>
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.interfaces.IEnvironmentAware, <a href="#@cdklabs/cdk-amazonmq.IBrokerDeployment">IBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBrokerDeployment">IRabbitMqBrokerDeployment</a>, <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBroker">IRabbitMqBroker</a>, <a href="#@cdklabs/cdk-amazonmq.IRabbitMqBrokerInstance">IRabbitMqBrokerInstance</a>
 
 A representation of a single-instance broker comprised of one broker in one Availability Zone behind a Network Load Balancer (NLB)  Additional optimizations: - When subnet selection returns more then 1 subnets.
 
@@ -5341,6 +5557,7 @@ new RabbitMqBrokerInstance(scope: Construct, id: string, props: RabbitMqBrokerIn
 | --- | --- |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerInstance.toString">toString</a></code> | Returns a string representation of this construct. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerInstance.with">with</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerInstance.applyCrossStackReferenceStrength">applyCrossStackReferenceStrength</a></code> | Override the cross-stack reference strength for this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerInstance.applyRemovalPolicy">applyRemovalPolicy</a></code> | Apply the given removal policy to this resource. |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerInstance.metric">metric</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerInstance.metricAckRate">metricAckRate</a></code> | *No description.* |
@@ -5390,7 +5607,27 @@ constructs.
 
 - *Type:* ...constructs.IMixin[]
 
-The mixins to apply.
+---
+
+##### `applyCrossStackReferenceStrength` <a name="applyCrossStackReferenceStrength" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerInstance.applyCrossStackReferenceStrength"></a>
+
+```typescript
+public applyCrossStackReferenceStrength(strength: ReferenceStrength): void
+```
+
+Override the cross-stack reference strength for this resource.
+
+When set, any cross-stack reference to this resource will use the specified
+mechanism instead of the global default determined by the
+`@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+selectively weakening specific references to avoid the "deadly embrace" problem
+without changing the app-wide default.
+
+###### `strength`<sup>Required</sup> <a name="strength" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerInstance.applyCrossStackReferenceStrength.parameter.strength"></a>
+
+- *Type:* aws-cdk-lib.ReferenceStrength
+
+The reference strength to use for this resource.
 
 ---
 
@@ -5954,7 +6191,7 @@ public readonly endpoints: RabbitMqBrokerEndpoints;
 
 ### RabbitMqCustomResource <a name="RabbitMqCustomResource" id="@cdklabs/cdk-amazonmq.RabbitMqCustomResource"></a>
 
-- *Implements:* aws-cdk-lib.aws_ec2.IConnectable, aws-cdk-lib.aws_iam.IGrantable
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.aws_ec2.IConnectable, aws-cdk-lib.aws_iam.IGrantable
 
 #### Initializers <a name="Initializers" id="@cdklabs/cdk-amazonmq.RabbitMqCustomResource.Initializer"></a>
 
