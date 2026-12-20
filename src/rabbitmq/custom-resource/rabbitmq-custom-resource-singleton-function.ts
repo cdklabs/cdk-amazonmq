@@ -20,7 +20,7 @@ export class RabbitMqCustomResourceSingletonFunction
         "src/rabbitmq/custom-resource/handler/rabbit-mq-api-call.lambda/index.ts",
       ...props,
       lambdaPurpose: "RMQ",
-      runtime: new lambda.Runtime("nodejs18.x", lambda.RuntimeFamily.NODEJS),
+      runtime: lambda.Runtime.NODEJS_22_X,
       handler: "index.handler",
       code: lambda.Code.fromAsset(
         path.join(
