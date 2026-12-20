@@ -22,6 +22,7 @@ Higher level constructs for RabbitMQ Bokers  | ![Experimental](https://img.shiel
 ## Table of Contents
 
 - [Introduction](#introduction)
+  - [Requirements](#requirements)
   - [Security](#security)
 - [ActiveMQ Brokers](#activemq-brokers)
   - [ActiveMQ Broker Deployments](#activemq-broker-deployments)
@@ -62,6 +63,11 @@ The separation allows for expressing the resources as types in two ways:
 - *is*, where a *broker deployment* implements the *broker* behavioral interface
 - *has*, where a *broker deployment* contains (a set of) *brokers*.
 
+### Requirements
+
+- Node.js 22 or later
+- `aws-cdk-lib` 2.279.0 or later, and `constructs` 10.5.1 or later
+
 ### Security
 
 In order to build secure solutions follow the guidelines and recommendations in the *[Security](https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/using-amazon-mq-securely.html)* section of the AWS documentation for the Amazon MQ.
@@ -88,7 +94,7 @@ declare const brokerUser: ISecret;
 
 const broker = new ActiveMqBrokerInstance(stack, 'ActiveMqBroker', {
   publiclyAccessible: false,
-  version: ActiveMqBrokerEngineVersion.V5_18,
+  version: ActiveMqBrokerEngineVersion.V5_19,
   instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
   userManagement: ActiveMqBrokerUserManagement.simple({
     users: [{
@@ -123,7 +129,7 @@ declare const vpcSubnets: SubnetSelection;
 
 const brokerPair = new ActiveMqBrokerRedundantPair(stack, 'ActiveMqBrokerPair', {
   publiclyAccessible: false,
-  version: ActiveMqBrokerEngineVersion.V5_18,
+  version: ActiveMqBrokerEngineVersion.V5_19,
   instanceType: InstanceType.of(InstanceClass.M5, InstanceSize.LARGE),
   userManagement: ActiveMqBrokerUserManagement.simple({
     users: [{
@@ -257,14 +263,14 @@ declare const configurationData: string;
 const customConfiguration = new ActiveMqBrokerConfiguration(stack, 'CustomConfiguration', {
   configurationName: 'ConfigurationName',
   description: 'ConfigurationDescription',
-  engineVersion: ActiveMqBrokerEngineVersion.V5_18,
+  engineVersion: ActiveMqBrokerEngineVersion.V5_19,
   authenticationStrategy: ActiveMqAuthenticationStrategy.SIMPLE,
   definition: ActiveMqBrokerConfigurationDefinition.data(configurationData),
 });
 
 const broker = new ActiveMqBrokerInstance(stack, 'Broker', {
   publiclyAccessible: false,
-  version: ActiveMqBrokerEngineVersion.V5_18,
+  version: ActiveMqBrokerEngineVersion.V5_19,
   instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
   userManagement: ActiveMqBrokerUserManagement.simple({
     users: [{
@@ -343,7 +349,7 @@ declare const serviceAccountSecret: ISecret;
 
 const broker = new ActiveMqBrokerInstance(stack, 'ActiveMqBrokerInstance', {
   publiclyAccessible: false,
-  version: ActiveMqBrokerEngineVersion.V5_18,
+  version: ActiveMqBrokerEngineVersion.V5_19,
   instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
   userManagement: ActiveMqBrokerUserManagement.ldap({
     hosts: ['ldap.example.com'],
@@ -444,8 +450,8 @@ declare const adminSecret: ISecret;
 
 const broker = new RabbitMqBrokerInstance(stack, 'RabbitMqBroker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V3_13,
-  instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
+  version: RabbitMqBrokerEngineVersion.V4_2,
+  instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {
       username: adminSecret.secretValueFromJson('username').unsafeUnwrap(),
@@ -471,8 +477,8 @@ declare const adminSecret: ISecret;
 
 const broker = new RabbitMqBrokerCluster(stack, 'RabbitMqBroker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V3_13,
-  instanceType: InstanceType.of(InstanceClass.M5, InstanceSize.LARGE),
+  version: RabbitMqBrokerEngineVersion.V4_2,
+  instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.LARGE),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {
       username: adminSecret.secretValueFromJson('username').unsafeUnwrap(),
@@ -634,8 +640,8 @@ declare const adminSecret: ISecret;
 
 const broker = new RabbitMqBrokerInstance(stack, 'RabbitMqBroker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V3_13,
-  instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
+  version: RabbitMqBrokerEngineVersion.V4_2,
+  instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {
       username: adminSecret.secretValueFromJson('username').unsafeUnwrap(),
@@ -661,8 +667,8 @@ declare const stack: Stack;
 
 const broker = new RabbitMqBrokerInstance(stack, 'RabbitMqBroker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V3_13,
-  instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
+  version: RabbitMqBrokerEngineVersion.V4_2,
+  instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.configManaged(),
 });
 ```
@@ -695,7 +701,7 @@ declare const adminSecret: ISecret;
 const customConfiguration = new RabbitMqBrokerConfiguration(stack, 'CustomConfiguration', {
   configurationName: 'ConfigurationName',
   description: 'ConfigurationDescription',
-  engineVersion: RabbitMqBrokerEngineVersion.V3_13,
+  engineVersion: RabbitMqBrokerEngineVersion.V4_2,
   definition: RabbitMqBrokerConfigurationDefinition.parameters({
     consumerTimeout: Duration.minutes(20),
   }),
@@ -703,8 +709,8 @@ const customConfiguration = new RabbitMqBrokerConfiguration(stack, 'CustomConfig
 
 const broker = new RabbitMqBrokerInstance(stack, 'Broker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V3_13,
-  instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
+  version: RabbitMqBrokerEngineVersion.V4_2,
+  instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {
       username: adminSecret.secretValueFromJson('username').unsafeUnwrap(),
