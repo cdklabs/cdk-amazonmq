@@ -20,7 +20,7 @@ const stack = new Stack(app, "RabbitMqBrokerInstanceConfigManagedTest");
 
 new RabbitMqBrokerInstance(stack, "Broker", {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V3_13,
+  version: RabbitMqBrokerEngineVersion.V4_3,
   instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.configManaged(),
 });

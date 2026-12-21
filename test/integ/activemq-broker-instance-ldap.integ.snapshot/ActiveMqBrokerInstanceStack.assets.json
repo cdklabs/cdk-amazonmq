@@ -71,16 +71,16 @@
         }
       }
     },
-    "907eb90562158b926cacb6e94047218fbe098d928c0f6949809d9082f566b2c1": {
+    "8a31187f82b162c2875c52148b2f3d16174fa4f18615040b19a1fefc2909f684": {
       "displayName": "ActiveMqBrokerInstanceStack Template",
       "source": {
         "path": "ActiveMqBrokerInstanceStack.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-fdde0ceb": {
+        "current_account-current_region-7685d53c": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "907eb90562158b926cacb6e94047218fbe098d928c0f6949809d9082f566b2c1.json",
+          "objectKey": "8a31187f82b162c2875c52148b2f3d16174fa4f18615040b19a1fefc2909f684.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

@@ -94,7 +94,7 @@ const brokerUser = new Secret(stack, "BrokerUser", {
 
 const broker = new ActiveMqBrokerRedundantPair(stack, "Broker", {
   publiclyAccessible: false,
-  version: ActiveMqBrokerEngineVersion.V5_18,
+  version: ActiveMqBrokerEngineVersion.V5_19,
   instanceType: InstanceType.of(InstanceClass.M5, InstanceSize.LARGE),
   userManagement: ActiveMqBrokerUserManagement.simple({
     users: [

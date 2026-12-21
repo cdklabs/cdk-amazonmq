@@ -1,16 +1,16 @@
 {
   "version": "55.0.0",
   "files": {
-    "e564684845d0694fd72ed17e66c70ecb9fb10496c9e8cc1fb8762efabdd80677": {
+    "1bc7a0968df001e50d4575f72595dd2015f8328762d746fa4b95f69095c2e638": {
       "displayName": "RabbitMqBrokerInstanceConfigManagedTest Template",
       "source": {
         "path": "RabbitMqBrokerInstanceConfigManagedTest.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-6eab94d0": {
+        "current_account-current_region-4130e40c": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "e564684845d0694fd72ed17e66c70ecb9fb10496c9e8cc1fb8762efabdd80677.json",
+          "objectKey": "1bc7a0968df001e50d4575f72595dd2015f8328762d746fa4b95f69095c2e638.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
