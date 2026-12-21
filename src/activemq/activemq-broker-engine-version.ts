@@ -11,6 +11,7 @@ SPDX-License-Identifier: Apache-2.0
 export class ActiveMqBrokerEngineVersion {
   public static readonly V5_19 = new ActiveMqBrokerEngineVersion("5.19");
 
+  /** @deprecated Amazon MQ ends support for ActiveMQ 5.18 on March 15, 2027. Use V5_19. */
   public static readonly V5_18 = new ActiveMqBrokerEngineVersion("5.18");
 
   /** @deprecated ActiveMQ 5.17 reached end of support on June 16, 2025. */
