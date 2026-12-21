@@ -30,7 +30,7 @@ describe("RabbitMQ Broker User Management Validation", () => {
     expect(() => {
       new RabbitMqBrokerInstance(stack, "Broker", {
         publiclyAccessible: false,
-        version: RabbitMqBrokerEngineVersion.V3_13,
+        version: RabbitMqBrokerEngineVersion.V4_3,
         instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
         admin: {
           username: adminSecret.secretValueFromJson("username").unsafeUnwrap(),
@@ -52,7 +52,7 @@ describe("RabbitMQ Broker User Management Validation", () => {
     expect(() => {
       new RabbitMqBrokerInstance(stack, "Broker", {
         publiclyAccessible: false,
-        version: RabbitMqBrokerEngineVersion.V3_13,
+        version: RabbitMqBrokerEngineVersion.V4_3,
         instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
       });
     }).toThrow("One of 'admin' or 'userManagement' needs to be specified");
@@ -62,7 +62,7 @@ describe("RabbitMQ Broker User Management Validation", () => {
     expect(() => {
       new RabbitMqBrokerInstance(stack, "Broker", {
         publiclyAccessible: false,
-        version: RabbitMqBrokerEngineVersion.V3_13,
+        version: RabbitMqBrokerEngineVersion.V4_3,
         instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
         admin: {
           username: adminSecret.secretValueFromJson("username").unsafeUnwrap(),
@@ -76,7 +76,7 @@ describe("RabbitMQ Broker User Management Validation", () => {
     expect(() => {
       new RabbitMqBrokerInstance(stack, "Broker", {
         publiclyAccessible: false,
-        version: RabbitMqBrokerEngineVersion.V3_13,
+        version: RabbitMqBrokerEngineVersion.V4_3,
         instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.MICRO),
         userManagement: RabbitMqBrokerUserManagement.simple({
           admin: {
