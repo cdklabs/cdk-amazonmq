@@ -138,7 +138,7 @@ const broker = new ActiveMqBrokerInstance(stack, "Broker", {
   publiclyAccessible: false,
   vpc,
   vpcSubnets,
-  version: ActiveMqBrokerEngineVersion.V5_18,
+  version: ActiveMqBrokerEngineVersion.V5_19,
   instanceType: InstanceType.of(InstanceClass.M5, InstanceSize.LARGE),
   storageType: StorageType.EBS,
   userManagement: ActiveMqBrokerUserManagement.simple({

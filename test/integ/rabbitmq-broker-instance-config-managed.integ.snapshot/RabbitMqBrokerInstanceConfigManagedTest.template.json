@@ -10,7 +10,7 @@
      "UseAwsOwnedKey": true
     },
     "EngineType": "RABBITMQ",
-    "EngineVersion": "3.13",
+    "EngineVersion": "4.3",
     "HostInstanceType": "mq.m7g.medium",
     "PubliclyAccessible": false,
     "Users": []

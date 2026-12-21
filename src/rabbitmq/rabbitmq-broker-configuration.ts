@@ -56,7 +56,7 @@ export interface IRabbitMqBrokerConfiguration extends IBrokerConfiguration {
    *
    * // Create a new configuration and associate it:
    * // new RabbitMqBrokerConfiguration(stack, 'NewConfig', {
-   * //   engineVersion: RabbitMqBrokerEngineVersion.V4_2,
+   * //   engineVersion: RabbitMqBrokerEngineVersion.V4_3,
    * //   definition: RabbitMqBrokerConfigurationDefinition.data('...'),
    * //   description: 'New configuration'
    * // }).associateWith(broker);

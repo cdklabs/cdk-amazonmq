@@ -450,7 +450,7 @@ declare const adminSecret: ISecret;
 
 const broker = new RabbitMqBrokerInstance(stack, 'RabbitMqBroker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V4_2,
+  version: RabbitMqBrokerEngineVersion.V4_3,
   instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {
@@ -477,7 +477,7 @@ declare const adminSecret: ISecret;
 
 const broker = new RabbitMqBrokerCluster(stack, 'RabbitMqBroker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V4_2,
+  version: RabbitMqBrokerEngineVersion.V4_3,
   instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.LARGE),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {
@@ -640,7 +640,7 @@ declare const adminSecret: ISecret;
 
 const broker = new RabbitMqBrokerInstance(stack, 'RabbitMqBroker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V4_2,
+  version: RabbitMqBrokerEngineVersion.V4_3,
   instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {
@@ -667,7 +667,7 @@ declare const stack: Stack;
 
 const broker = new RabbitMqBrokerInstance(stack, 'RabbitMqBroker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V4_2,
+  version: RabbitMqBrokerEngineVersion.V4_3,
   instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.configManaged(),
 });
@@ -701,7 +701,7 @@ declare const adminSecret: ISecret;
 const customConfiguration = new RabbitMqBrokerConfiguration(stack, 'CustomConfiguration', {
   configurationName: 'ConfigurationName',
   description: 'ConfigurationDescription',
-  engineVersion: RabbitMqBrokerEngineVersion.V4_2,
+  engineVersion: RabbitMqBrokerEngineVersion.V4_3,
   definition: RabbitMqBrokerConfigurationDefinition.parameters({
     consumerTimeout: Duration.minutes(20),
   }),
@@ -709,7 +709,7 @@ const customConfiguration = new RabbitMqBrokerConfiguration(stack, 'CustomConfig
 
 const broker = new RabbitMqBrokerInstance(stack, 'Broker', {
   publiclyAccessible: false,
-  version: RabbitMqBrokerEngineVersion.V4_2,
+  version: RabbitMqBrokerEngineVersion.V4_3,
   instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {

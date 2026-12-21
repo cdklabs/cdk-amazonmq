@@ -23,7 +23,7 @@ describe("RabbitMqBrokerDeployment", () => {
       "TestBroker",
       {
         publiclyAccessible: false,
-        version: RabbitMqBrokerEngineVersion.V3_13,
+        version: RabbitMqBrokerEngineVersion.V4_3,
         instanceType: InstanceType.of(InstanceClass.M5, InstanceSize.LARGE),
         admin: {
           username: "username",

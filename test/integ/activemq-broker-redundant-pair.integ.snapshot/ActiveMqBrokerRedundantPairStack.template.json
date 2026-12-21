@@ -423,7 +423,7 @@
      "UseAwsOwnedKey": true
     },
     "EngineType": "ACTIVEMQ",
-    "EngineVersion": "5.18",
+    "EngineVersion": "5.19",
     "HostInstanceType": "mq.m5.large",
     "PubliclyAccessible": false,
     "SecurityGroups": [

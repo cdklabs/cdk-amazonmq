@@ -11144,7 +11144,9 @@ public readonly V5_17_6: ActiveMqBrokerEngineVersion;
 
 ---
 
-##### `V5_18`<sup>Required</sup> <a name="V5_18" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerEngineVersion.property.V5_18"></a>
+##### ~~`V5_18`~~<sup>Required</sup> <a name="V5_18" id="@cdklabs/cdk-amazonmq.ActiveMqBrokerEngineVersion.property.V5_18"></a>
+
+- *Deprecated:* Amazon MQ ends support for ActiveMQ 5.18 on March 15, 2027. Use V5_19.
 
 ```typescript
 public readonly V5_18: ActiveMqBrokerEngineVersion;
@@ -11417,6 +11419,8 @@ RabbitMqBrokerConfigurationDefinition.parameters(parameters: RabbitMqBrokerConfi
 
 The Amazon RabbitMQ Broker Engine version.
 
+RabbitMQ 4.x brokers run only on `mq.m7g` instance types.
+
 > [https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/rabbitmq-version-management.html](https://docs.aws.amazon.com/amazon-mq/latest/developer-guide/rabbitmq-version-management.html)
 
 #### Initializers <a name="Initializers" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion.Initializer"></a>
@@ -11486,6 +11490,7 @@ RabbitMqBrokerEngineVersion.of(version: string)
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion.property.V3_12_13">V3_12_13</a></code> | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion">RabbitMqBrokerEngineVersion</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion.property.V3_13">V3_13</a></code> | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion">RabbitMqBrokerEngineVersion</a></code> | *No description.* |
 | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion.property.V4_2">V4_2</a></code> | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion">RabbitMqBrokerEngineVersion</a></code> | *No description.* |
+| <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion.property.V4_3">V4_3</a></code> | <code><a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion">RabbitMqBrokerEngineVersion</a></code> | *No description.* |
 
 ---
 
@@ -11537,7 +11542,9 @@ public readonly V3_12_13: RabbitMqBrokerEngineVersion;
 
 ---
 
-##### `V3_13`<sup>Required</sup> <a name="V3_13" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion.property.V3_13"></a>
+##### ~~`V3_13`~~<sup>Required</sup> <a name="V3_13" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion.property.V3_13"></a>
+
+- *Deprecated:* Amazon MQ ends support for RabbitMQ 3.13 on June 15, 2027. Use V4_2 or later.
 
 ```typescript
 public readonly V3_13: RabbitMqBrokerEngineVersion;
@@ -11551,6 +11558,16 @@ public readonly V3_13: RabbitMqBrokerEngineVersion;
 
 ```typescript
 public readonly V4_2: RabbitMqBrokerEngineVersion;
+```
+
+- *Type:* <a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion">RabbitMqBrokerEngineVersion</a>
+
+---
+
+##### `V4_3`<sup>Required</sup> <a name="V4_3" id="@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion.property.V4_3"></a>
+
+```typescript
+public readonly V4_3: RabbitMqBrokerEngineVersion;
 ```
 
 - *Type:* <a href="#@cdklabs/cdk-amazonmq.RabbitMqBrokerEngineVersion">RabbitMqBrokerEngineVersion</a>
@@ -13293,7 +13310,7 @@ Creates a new revision of this configuration.
 
 // Create a new configuration and associate it:
 // new RabbitMqBrokerConfiguration(stack, 'NewConfig', {
-//   engineVersion: RabbitMqBrokerEngineVersion.V4_2,
+//   engineVersion: RabbitMqBrokerEngineVersion.V4_3,
 //   definition: RabbitMqBrokerConfigurationDefinition.data('...'),
 //   description: 'New configuration'
 // }).associateWith(broker);

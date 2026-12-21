@@ -37,7 +37,7 @@ const brokerAdminCreds = new Secret(stack, "BrokerCreds", {
 
 const broker = new RabbitMqBrokerInstance(stack, "Broker", {
   publiclyAccessible: true,
-  version: RabbitMqBrokerEngineVersion.V3_13,
+  version: RabbitMqBrokerEngineVersion.V4_3,
   instanceType: InstanceType.of(InstanceClass.M7G, InstanceSize.MEDIUM),
   userManagement: RabbitMqBrokerUserManagement.simple({
     admin: {
